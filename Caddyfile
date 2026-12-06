@@ -1,0 +1,6 @@
+# Caddy terminates TLS and forwards both HTTP and WebSocket traffic.
+# DOMAIN and PORT come from the environment (docker-compose.yml / .env).
+{$DOMAIN} {
+	encode zstd gzip
+	reverse_proxy app:{$PORT}
+}

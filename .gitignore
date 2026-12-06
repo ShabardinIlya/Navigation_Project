@@ -1,1 +1,15 @@
+node_modules/
+dist/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.env
+certs/
+*.pem
+*.key
+*.crt
+.opencode/
 data/
