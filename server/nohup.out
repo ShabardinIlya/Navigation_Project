@@ -1,0 +1,12 @@
+2026-12-06 19:29:42,061 | INFO | uvicorn.error | Started server process [28286]
+2026-12-06 19:29:42,061 | INFO | uvicorn.error | Waiting for application startup.
+2026-12-06 19:29:42,061 | INFO | uvicorn.error | Application startup complete.
+2026-12-06 19:29:42,062 | ERROR | uvicorn.error | [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+2026-12-06 19:29:42,062 | INFO | uvicorn.error | Waiting for application shutdown.
+2026-12-06 19:29:42,062 | INFO | uvicorn.error | Application shutdown complete.
+2026-12-06 19:30:27,463 | INFO | uvicorn.error | Started server process [28393]
+2026-12-06 19:30:27,463 | INFO | uvicorn.error | Waiting for application startup.
+2026-12-06 19:30:27,463 | INFO | uvicorn.error | Application startup complete.
+2026-12-06 19:30:27,464 | ERROR | uvicorn.error | [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+2026-12-06 19:30:27,464 | INFO | uvicorn.error | Waiting for application shutdown.
+2026-12-06 19:30:27,464 | INFO | uvicorn.error | Application shutdown complete.
