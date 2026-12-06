@@ -12,3 +12,4 @@ certs/
 *.key
 *.crt
 .opencode/
+data/
