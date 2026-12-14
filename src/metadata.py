@@ -1,9 +1,14 @@
 import math
+from zipfile import ZipFile
 from PIL import Image, ExifTags
 
 
 def dms_to_decimal(dms):
     degrees, minutes, seconds = map(float, dms)
+    if not all(map(math.isfinite, (degrees, minutes, seconds))):
+        raise ValueError("Координаты содержат NaN или бесконечность")
+    if degrees < 0 or not 0 <= minutes < 60 or not 0 <= seconds < 60:
+        raise ValueError("Некорректные градусы, минуты или секунды")
     return degrees + minutes / 60 + seconds / 3600
 
 
@@ -64,6 +69,12 @@ def get_coords(file):
         lon = -lon
 
     return lat, lon
+
+
+def read_archive_coords(archive_path, image_name):
+    with ZipFile(archive_path) as archive:
+        with archive.open(image_name) as stream:
+            return get_coords(stream)
 
 
 def haversine(lat1, lon1, lat2, lon2):
